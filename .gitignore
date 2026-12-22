@@ -1,0 +1,19 @@
+# 环境变量与密钥
+.env
+docker/.env
+*.key
+*token*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Docker 数据与日志
+docker/volumes/
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
